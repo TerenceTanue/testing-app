@@ -24,7 +24,7 @@ with col1:
     Click below to explore more.
     """)
     st.markdown("""
-        <a href="https://crop-recomendation-project.streamlit.app/" target="_blank">
+        <a href="https://croprecommendationproj.streamlit.app/" target="_blank">
             <button style='background-color: #4CAF50; color: white; font-size: 18px; padding: 10px 24px; border: none; border-radius: 8px; cursor: pointer; box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); transition: background-color 0.3s, transform 0.3s;'>
                 Explore Crop Recommendation
             </button>
@@ -40,7 +40,7 @@ with col2:
     Click below to explore more.
     """)
     st.markdown("""
-        <a href="https://potatodiseasepredediction.streamlit.app/" target="_blank">
+        <a href="https://potatodiseases.streamlit.app/" target="_blank">
             <button style='background-color: #4CAF50; color: white; font-size: 18px; padding: 10px 24px; border: none; border-radius: 8px; cursor: pointer; box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); transition: background-color 0.3s, transform 0.3s;'>
                 Explore Potato Disease Classifier
             </button>
